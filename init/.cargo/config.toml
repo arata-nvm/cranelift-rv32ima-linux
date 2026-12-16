@@ -1,0 +1,7 @@
+[target.riscv32im-unknown-none-elf]
+rustflags = [
+  "-Zcodegen-backend=../target/release/librustc_codegen_cranelift.dylib",
+  "-Crelocation-model=pic",
+  "-Clink-arg=-Tlink.ld",
+  "-Clink-arg=--oformat=binary",
+]

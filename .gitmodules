@@ -1,0 +1,8 @@
+[submodule "wasmtime"]
+	path = wasmtime
+	url = https://github.com/arata-nvm/wasmtime.git
+	branch = rv32ima
+[submodule "rustc_codegen_cranelift"]
+	path = rustc_codegen_cranelift
+	url = https://github.com/arata-nvm/rustc_codegen_cranelift.git
+	branch = rv32ima
